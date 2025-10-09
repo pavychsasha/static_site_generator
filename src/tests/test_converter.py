@@ -434,7 +434,7 @@ the **same** even with inline stuff
         self.assertEqual(node.tag, "div")
         self.assertEqual(len(node.children), 2)
         self.assertEqual(node.children[0].tag, "h1")
-        self.assertEqual(node.children[0].children[0].value, "# Heading Level 1")
+        self.assertEqual(node.children[0].children[0].value, "Heading Level 1")
 
         blockquote_html = node.children[1].to_html()
         self.assertEqual(
